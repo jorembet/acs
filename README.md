@@ -4,6 +4,12 @@ Binary release siap pakai untuk **Authentication Centralization System (ACS)** â
 
 > Branch `release` hanya berisi artefak hasil compile. Source code berada di branch `main`.
 
+## Tampilan Aplikasi
+
+![Tampilan ACS](Screenshot.png)
+
+Penjelasan setiap menu tersedia di [PENJELASAN_MENU.md](PENJELASAN_MENU.md).
+
 ## Isi Rilis
 
 | File | Fungsi |
