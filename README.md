@@ -76,8 +76,6 @@ sha256sum -c SHA256SUMS
 - FreeRADIUS menangani autentikasi PPPoE/hotspot.
 - Cloudflare Tunnel (opsional) meneruskan akses publik ke `localhost:8080`.
 
-Tidak memerlukan Redis, nginx, Caddy, atau gateway WhatsApp lokal.
-
 ## Kebutuhan Sistem
 
 - Linux x86_64 dengan glibc 2.39 atau lebih baru.
