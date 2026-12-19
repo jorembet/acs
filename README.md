@@ -14,6 +14,7 @@ Artefak hasil compile tersedia di branch [`release`](/jorembet/acs/tree/release)
 | `gpon-worker` | Worker latar: polling OLT/MikroTik, monitoring, billing otomatis, SLA, alarm, MRTG/NetFlow |
 | `gpon-migrate` | Menjalankan migrasi skema database |
 | `gpon-admin` | Utilitas administrasi CLI |
+| `gpon-wa` | Gateway WhatsApp Rust (`whatsapp-rust`) + bot interaktif, port `3001` |
 | `SHA256SUMS` | Checksum SHA-256 untuk verifikasi integritas |
 
 Verifikasi:
@@ -60,6 +61,14 @@ sha256sum -c SHA256SUMS
 - Tiket gangguan, SLA, broadcast WhatsApp, dan logbook shift NOC.
 - Work order lapangan dengan GPS check-in, checklist, foto, pengukuran optik, dan BAST digital.
 
+### WhatsApp Gateway & Bot
+
+- Gateway WhatsApp Rust (`gpon-wa`) berbasis `whatsapp-rust`, pairing QR, dan sesi persisten di SQLite.
+- Bot interaktif: `MENU`, cek tagihan, info paket/langganan, cara pembayaran, lapor gangguan, hubungi CS, status tiket, dan balasan lanjutan pada tiket aktif.
+- Setiap pesan keluar menyertakan kode referensi `#REFF-XXXXXXXX`.
+- `gpon-api` mem-proxy `/wa-api/*` ke gateway di port `3001`.
+- Mendukung transport chat API eksternal atau Meta Cloud API sesuai konfigurasi.
+
 ### Dokumen & Administrasi
 
 - Rantai dokumen SPK → DO → BALAP → BAUT → BAST dan cetak PDF.
@@ -72,6 +81,7 @@ sha256sum -c SHA256SUMS
 
 - `gpon-api` menyajikan API dan frontend sekaligus di port `8080`.
 - `gpon-worker` berjalan sebagai proses terpisah untuk pekerjaan latar.
+- `gpon-wa` berjalan di port `3001` sebagai gateway WhatsApp Rust; `gpon-api` mem-proxy `/wa-api/*`.
 - MariaDB menyimpan data utama dan tabel FreeRADIUS.
 - FreeRADIUS menangani autentikasi PPPoE/hotspot.
 - Cloudflare Tunnel (opsional) meneruskan akses publik ke `localhost:8080`.
