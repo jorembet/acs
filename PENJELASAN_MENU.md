@@ -76,7 +76,7 @@ Konfigurasi perangkat dan perencanaan jaringan.
 - **Router MikroTik** — Inventori, kredensial, dan pengelolaan router RouterOS.
 - **HTTPS Domain Hotspot (Tunnel & VPN)** — Pengaturan domain HTTPS untuk halaman login hotspot.
 - **Access Point Ruijie** — Inventori dan konfigurasi AP Ruijie Reyee.
-- **Ubiquiti (airMAX / UniFi)** — Inventori dan konfigurasi perangkat Ubiquiti.
+- **Ubiquiti (airMAX / UniFi)** — Inventori dan konfigurasi perangkat Ubiquiti, termasuk opsi WPA2-Enterprise (RADIUS, EAP Identity/Password).
 
 ---
 
@@ -130,8 +130,8 @@ Visualisasi hubungan OLT, ODP, OTB, pelanggan, dan perangkat jaringan.
 - **Reseller & Top-Up Saldo** — Pengelolaan reseller dan saldo.
 - **Pembukuan & Siklus** — Siklus akuntansi voucher: produksi, terjual, terpakai, dan kedaluwarsa.
 - **Tercetak & radacct** — Voucher yang tercetak dan penggunaannya di sesi RADIUS.
-- **Cetak & Export A4** — Cetak lembar A4 dan ekspor script/format.
-- **Template & QR Code** — Desain template voucher dan QR code.
+- **Cetak & Export A4** — Cetak lembar A4 dan ekspor script/format, termasuk mode QR WiFi PEAP.
+- **Template & QR Code** — Desain template voucher dan QR code (login hotspot atau WiFi WPA2-Enterprise/PEAP).
 
 ---
 
@@ -159,7 +159,7 @@ Pengelolaan tiket pelanggan: keluhan, gangguan jaringan, prioritas, SLA, penugas
 - **Uji radtest & Accounting** — Pengujian autentikasi dan data accounting.
 - **Login by MAC (MikroTik)** — Autentikasi perangkat berdasarkan MAC.
 - **NAS Client (MikroTik/OLT)** — Daftar NAS dan shared secret.
-- **Generator Script & Config** — Membuat script konfigurasi RADIUS untuk perangkat.
+- **Generator Script & Config** — Membuat script konfigurasi RADIUS untuk perangkat, termasuk referensi WiFi Enterprise/PEAP.
 
 ---
 
@@ -202,7 +202,7 @@ Integrasi Custom API Hub: endpoint mitra/vendor, metode HTTP, variabel, token, d
 
 ## 20. Administrasi
 
-- **Branding & Tipografi** — Nama brand, subtitle, SSID voucher, tema warna, font, ukuran font, lebar sidebar, ukuran font sidebar, dan jarak antar menu.
+- **Branding & Tipografi** — Nama brand, subtitle, SSID voucher (termasuk QR PEAP), tema warna, font, ukuran font, lebar sidebar, ukuran font sidebar, dan jarak antar menu.
 - **User & RBAC** — Manajemen pengguna, peran, dan hak akses.
 - **Kapasitas & Skala ONU** — Kapasitas perangkat, target ONU, dan interval polling.
 - **Pemisahan Server (Multi-IP)** — Konfigurasi topologi frontend/API/worker/database dan generator file deployment.
