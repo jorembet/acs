@@ -137,11 +137,13 @@ Visualisasi hubungan OLT, ODP, OTB, pelanggan, dan perangkat jaringan.
 
 ## 12. WhatsApp Bot
 
-- **Koneksi & QR** — Status koneksi transport WhatsApp. Gateway lokal sudah tidak dijalankan; gunakan chat API eksternal atau Cloud API.
-- **Bot Interaktif** — Aturan balasan otomatis dan alur percakapan.
+- **Koneksi & QR** — Status koneksi gateway WhatsApp lokal (`gpon-wa`), pairing QR, dan konfigurasi transport (chat API eksternal atau Meta Cloud API).
+- **Bot Interaktif** — Aturan balasan otomatis dan alur percakapan pelanggan.
 - **Kirim Pesan** — Kirim pesan manual dari dashboard.
 - **Broadcast** — Kirim pengumuman ke banyak penerima.
 - **Riwayat & Inbox** — Riwayat pesan dan daftar opt-out.
+
+Setiap pesan keluar dari gateway menyertakan kode referensi `#REFF-XXXXXXXX`.
 
 ---
 
