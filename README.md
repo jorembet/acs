@@ -33,6 +33,13 @@ sha256sum -c SHA256SUMS
 - Monitoring redaman optik, sesi PPPoE/hotspot, alarm, SNMP trap, NetFlow/IPFIX, dan MRTG.
 - Generator konfigurasi ZTE, VSOL, C-Data, MikroTik RouterOS, dan Ruijie Reyee.
 
+### WiFi Enterprise (WPA2-Enterprise)
+
+- FreeRADIUS PEAP-MSCHAPv2 untuk autentikasi WiFi WPA2-Enterprise.
+- QR voucher mode WiFi PEAP (`WIFI:T:WPA2-EAP;S:<ssid>;E:PEAP;PH2:MSCHAPV2;I:<identity>;P:<password>;;`).
+- Generator AP enterprise untuk Ubiquiti dan contoh konfigurasi MikroTik.
+- SSID voucher dapat diatur dari menu Branding & Tipografi.
+
 ### Autentikasi & Pelanggan
 
 - Manajemen pelanggan, paket internet, langganan PPPoE, dan perangkat pelanggan.
