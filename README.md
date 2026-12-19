@@ -3,6 +3,7 @@
 Binary release siap pakai untuk **Authentication Centralization System (ACS)** — platform operasi ISP terpadu untuk manajemen jaringan, autentikasi, pelanggan, billing, ERP, akuntansi, HRD, dan NOC.
 
 > Branch `release` hanya berisi artefak hasil compile. Source code berada di branch `main`.
+
 ## Isi Rilis
 
 | File | Fungsi |
@@ -62,24 +63,21 @@ sha256sum -c SHA256SUMS
 - Rantai dokumen SPK → DO → BALAP → BAUT → BAST dan cetak PDF.
 - RBAC multi-user, audit log, MFA/TOTP, branding, tema, tipografi, dan ukuran sidebar.
 - Kapasitas & skala ONU, pemisahan server/multi-IP, payment gateway, backup/restore, dan dummy data.
-- Menu dokumentasi in-app: README, PRD, dan SECURITY.
 - Komunikasi tim terenkripsi (E2EE).
 
 ## Arsitektur Runtime Ringkas
 
 - `gpon-api` menyajikan API dan frontend sekaligus di port `8080`.
 - `gpon-worker` berjalan sebagai proses terpisah untuk pekerjaan latar.
-- MariaDB menyimpan data utama dan tabel FreeRADIUS.
-- FreeRADIUS menangani autentikasi PPPoE/hotspot.
+- External MariaDB menyimpan data utama dan tabel FreeRADIUS.
+- External FreeRADIUS menangani autentikasi PPPoE/hotspot/WPA Enterprise.
 - Cloudflare Tunnel (opsional) meneruskan akses publik ke `localhost:8080`.
-
-Tidak memerlukan Redis, nginx, Caddy, atau gateway WhatsApp lokal.
 
 ## Kebutuhan Sistem
 
 - Linux x86_64 dengan glibc 2.39 atau lebih baru.
-- MariaDB/MySQL.
-- FreeRADIUS untuk autentikasi PPPoE/hotspot.
+- External MariaDB/MySQL.
+- External FreeRADIUS untuk autentikasi PPPoE/hotspot.
 - MikroTik/OLT/ONU sesuai integrasi yang dipakai.
 - Cloudflare Tunnel opsional untuk akses publik.
 
@@ -96,5 +94,4 @@ Tidak memerlukan Redis, nginx, Caddy, atau gateway WhatsApp lokal.
 
 - Binary dibangun dari source ACS versi `0.2.0`.
 - Frontend web sudah tertanam di dalam `gpon-api`.
-- Untuk perubahan UI, binary `gpon-api` harus di-rebuild.
 - Simpan backup database dan konfigurasi sebelum upgrade.
